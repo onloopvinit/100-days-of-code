@@ -1,2 +1,4 @@
 *.exe
 x
+/.idea/
+/CMakeLists.txt
